@@ -46,5 +46,16 @@
   "devDependencies": {
     "netlify-cli": "^3.8.6",
     "prettier": "^2.2.1"
+  },
+  "description": "![logo](https://github.com/pgnicolau/react-portfolio/blob/master/public/readme_image.png)",
+  "main": "index.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pgnicolau/react-portfolio.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/pgnicolau/react-portfolio/issues"
   }
 }
